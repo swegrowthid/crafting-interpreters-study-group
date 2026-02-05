@@ -1,0 +1,3 @@
+Repository ini bertujuan sebagai forum diskusi. Silahkan cek "discussions" tab ketika kelas dimulai pada tanggal 22 Maret 2026. Kenapa lama? Karena kami ingin coba menjalankan grup nand2tetris dulu (https://github.com/swegrowthid/nand2tetris-study-group), setelah nand2tetris berjalan 1 bulan, baru grup ini akan dibuka.
+
+Untuk pendaftaran secara resmi (tidak wajib), silahkan mengisi formulir berikut: https://docs.google.com/forms/d/1xuQ06C7bTIU1fRq4jUaV5mMpkm1Dchziro2IbYg23PI
